@@ -1,0 +1,9 @@
+ignore_dirs:
+  - bin
+  - obj
+  - node_modules
+  - .git
+  - dist
+
+allowed_extensions:
+  - .cs
